@@ -1,0 +1,11 @@
+function convertTemperature(degrees, unit){
+    if(unit === "C"){
+        return (degrees*9/5)+32 + "F";
+    }
+    else if(unit === "F"){
+        return (degrees-32)*5/9 + "C";   
+    }
+}
+
+console.log(convertTemperature(25, "C"));
+console.log(convertTemperature(86, "F"));
